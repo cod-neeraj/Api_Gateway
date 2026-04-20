@@ -1,0 +1,29 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+
+  - job_name: 'gatewayFinal'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['gatewayFinal:8080']
+
+  - job_name: 'userService'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['userService:8081']
+
+  - job_name: 'orderService'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['orderService:8082']
+
+  - job_name: 'productService'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['productService:8083']
+
+  - job_name: 'aiService'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['aiService:8085']
