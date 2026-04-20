@@ -14,7 +14,7 @@ public class GeminiClient {
 
     private final WebClient webClient;
 
-    private final String API_KEY = "AIzaSyApnPrxab2hedlCD1Qbpu9VURlc_vGRaxA";
+    private final String API_KEY = "";
 
     public GeminiClient() {
         this.webClient = WebClient.builder()
